@@ -21,10 +21,10 @@
   "homepage": "https://github.com/ZaraCarson2486/WUDFA-Frontier#readme",
   "dependencies": {
     "dotenv": "^18.0.5",
-    "express": "^5.2.1",
+    "express": "^5.3.0",
     "mysql2": "^3.24.5"
   },
   "devDependencies": {
-    "nodemon": "^3.1.14"
+    "nodemon": "^3.1.11"
   }
 }

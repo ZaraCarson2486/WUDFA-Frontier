@@ -4,6 +4,7 @@ const db = require('./db');
 const app = express();
 app.use(express.json());
 app.use(express.static('public'));
+app.use('/api/journals', require('./routes/journals'));
 app.get('/api/health', async (req, res) => {
   try {
     const [rows] = await db.query('SELECT 1 + 1 AS result');
